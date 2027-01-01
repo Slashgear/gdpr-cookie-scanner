@@ -871,7 +871,7 @@
       "category": "Analytics",
       "cookie": "__utmz",
       "domain": "",
-      "description": "Contains information about the traffic source or campaign that directed user to the website. The cookie is set when the GA.js javascript is loaded and updated when data is sent to the Google Anaytics server",
+      "description": "Contains information about the traffic source or campaign that directed user to the website. The cookie is set when the GA.js javascript is loaded and updated when data is sent to the Google Analytics server",
       "retentionPeriod": "6 months after last activity",
       "dataController": "Google",
       "privacyLink": "https://business.safety.google/privacy/",
@@ -25882,6 +25882,144 @@
       "retentionPeriod": "Until the visitor opts back in",
       "dataController": "Two Phase LLC (Privatus Analytics)",
       "privacyLink": "https://privatusanalytics.com/legal/privacy",
+      "wildcardMatch": "0"
+    }
+  ],
+  "CookieOfficer": [
+    {
+      "id": "271ea144-42cb-4872-bfc8-2b42c9d6cc49",
+      "category": "Functional",
+      "cookie": "co_consent",
+      "domain": "",
+      "description": "Stores the visitor's cookie consent choices set by the CookieOfficer consent banner.",
+      "retentionPeriod": "12 months",
+      "dataController": "CookieOfficer",
+      "privacyLink": "https://cookieofficer.com/privacy-policy",
+      "wildcardMatch": "0"
+    }
+  ],
+  "PixelYourSite": [
+    {
+      "id": "934d9d41-977b-4ddd-af6d-b634548694ac",
+      "category": "Marketing",
+      "cookie": "pbid",
+      "domain": "",
+      "description": "Assigns an external ID to the visitor, sent with browser and Conversions API events to improve event matching. Can be turned off in the plugin settings.",
+      "retentionPeriod": "180 days (set in the plugin settings)",
+      "dataController": "PixelYourSite",
+      "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "1e46dfbb-8d95-4e48-bb88-0061a435943e",
+      "category": "Marketing",
+      "cookie": "pysTrafficSource",
+      "domain": "",
+      "description": "Stores the traffic source of the first visit, added to the plugin's ad events.",
+      "retentionPeriod": "7 days (set in the plugin settings)",
+      "dataController": "PixelYourSite",
+      "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "12623caf-3f2c-41a1-8d23-0d81fc04602d",
+      "category": "Marketing",
+      "cookie": "pys_landing_page",
+      "domain": "",
+      "description": "Stores the landing page of the first visit, added to the plugin's ad events.",
+      "retentionPeriod": "7 days (set in the plugin settings)",
+      "dataController": "PixelYourSite",
+      "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "aca3bd93-1ce7-4d6c-9289-cc067ed8087b",
+      "category": "Marketing",
+      "cookie": "last_pysTrafficSource",
+      "domain": "",
+      "description": "Stores the traffic source of the latest visit, added to the plugin's ad events.",
+      "retentionPeriod": "7 days (set in the plugin settings)",
+      "dataController": "PixelYourSite",
+      "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "46161742-72ac-4b64-ad93-b67343435c58",
+      "category": "Marketing",
+      "cookie": "last_pys_landing_page",
+      "domain": "",
+      "description": "Stores the landing page of the latest visit, added to the plugin's ad events.",
+      "retentionPeriod": "7 days (set in the plugin settings)",
+      "dataController": "PixelYourSite",
+      "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "008f6458-4684-494b-a16a-84f6de4fa04f",
+      "category": "Analytics",
+      "cookie": "pys_first_visit",
+      "domain": "",
+      "description": "Marks the visitor's first visit, used for the plugin's WooCommerce reports.",
+      "retentionPeriod": "7 days (set in the plugin settings)",
+      "dataController": "PixelYourSite",
+      "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "397c96fb-c656-4455-b733-b6ae064c0e5d",
+      "category": "Analytics",
+      "cookie": "pys_start_session",
+      "domain": "",
+      "description": "Marks the start of a visit, used for the plugin's WooCommerce and Easy Digital Downloads reports.",
+      "retentionPeriod": "session",
+      "dataController": "PixelYourSite",
+      "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "5307fc35-b6fb-4c1b-ac25-94fd80dd005c",
+      "category": "Analytics",
+      "cookie": "pys_session_limit",
+      "domain": "",
+      "description": "Marks an ongoing visit, so a new session starts after a period of inactivity.",
+      "retentionPeriod": "60 minutes (set in the plugin settings)",
+      "dataController": "PixelYourSite",
+      "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+      "wildcardMatch": "0"
+    }
+  ],
+  "QorteQs": [
+    {
+      "id": "514dfe50-08f0-4908-850b-ad13107586b3",
+      "category": "Marketing",
+      "cookie": "nn_vid",
+      "domain": "",
+      "description": "Anonymous visitor identifier set by the QorteQs email marketing tracker, only after consent. Links the pages and products viewed to the same visitor, and to their contact once known (email link, log-in, order), to trigger email scenarios such as abandoned cart reminders. Also kept in local storage.",
+      "retentionPeriod": "13 months",
+      "dataController": "QorteQs",
+      "privacyLink": "https://qorteqs.com/privacy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "f85d0472-8b0f-4d1b-ac23-f4ba1b6b5d75",
+      "category": "Functional",
+      "cookie": "nn_consent",
+      "domain": "",
+      "description": "Set by the QorteQs WordPress plugin when the visitor consents to marketing tracking in the site's cookie banner, and deleted when they refuse. Lets the site's server know the visitor's choice before sending their activity to QorteQs.",
+      "retentionPeriod": "30 days",
+      "dataController": "QorteQs",
+      "privacyLink": "https://qorteqs.com/privacy",
+      "wildcardMatch": "0"
+    },
+    {
+      "id": "88453b87-350b-4d93-91f1-d9e683a4b6a1",
+      "category": "Marketing",
+      "cookie": "nn_ck",
+      "domain": "",
+      "description": "Local storage key set by the QorteQs email marketing tracker, only after consent, when the visitor arrives from a link in an email: key of the recognised contact, so that their visits are attached to their contact.",
+      "retentionPeriod": "Persistent",
+      "dataController": "QorteQs",
+      "privacyLink": "https://qorteqs.com/privacy",
       "wildcardMatch": "0"
     }
   ]
